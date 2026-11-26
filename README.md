@@ -1,9 +1,6 @@
 # ontology-comparision-guide
 
-
-# Databricks Genie Ontology — Architecture Guide
-
-A practitioner's comparison of how 10 platforms approach giving AI systems
+##A practitioner's comparison of how 10 platforms approach giving AI systems
 business context: Palantir Foundry Ontology, Databricks Genie Ontology,
 Stardog, Neo4j, Glean Context Graph, Tableau Semantics, Snowflake Semantic
 Views, AWS Context, and Microsoft Foundry IQ.
